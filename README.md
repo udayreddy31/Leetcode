@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0079-word-search](https://github.com/udayreddy31/Leetcode/tree/master/0079-word-search) |
 | [0169-majority-element](https://github.com/udayreddy31/Leetcode/tree/master/0169-majority-element) |
 | [0682-baseball-game](https://github.com/udayreddy31/Leetcode/tree/master/0682-baseball-game) |
 | [0912-sort-an-array](https://github.com/udayreddy31/Leetcode/tree/master/0912-sort-an-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/udayreddy31/Leetcode/tree/master/0079-word-search) |
 | [1672-richest-customer-wealth](https://github.com/udayreddy31/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Linked List
 |  |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/udayreddy31/Leetcode/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/udayreddy31/Leetcode/tree/master/0079-word-search) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/udayreddy31/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2296-design-a-text-editor](https://github.com/udayreddy31/Leetcode/tree/master/2296-design-a-text-editor) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/udayreddy31/Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -172,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/udayreddy31/Leetcode/tree/master/0079-word-search) |
 | [0101-symmetric-tree](https://github.com/udayreddy31/Leetcode/tree/master/0101-symmetric-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/udayreddy31/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/udayreddy31/Leetcode/tree/master/0112-path-sum) |
@@ -220,4 +224,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/udayreddy31/Leetcode/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/udayreddy31/Leetcode/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
