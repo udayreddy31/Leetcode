@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2119-a-number-after-a-double-reversal](https://github.com/udayreddy31/Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
 | [3525-find-x-value-of-array-ii](https://github.com/udayreddy31/Leetcode/tree/master/3525-find-x-value-of-array-ii) |
 | [3870-count-commas-in-range](https://github.com/udayreddy31/Leetcode/tree/master/3870-count-commas-in-range) |
+| [3886-sum-of-sortable-integers](https://github.com/udayreddy31/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Array
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2073-time-needed-to-buy-tickets](https://github.com/udayreddy31/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [3525-find-x-value-of-array-ii](https://github.com/udayreddy31/Leetcode/tree/master/3525-find-x-value-of-array-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/udayreddy31/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3886-sum-of-sortable-integers](https://github.com/udayreddy31/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Simulation
 |  |
 | ------- |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/udayreddy31/Leetcode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/udayreddy31/Leetcode/tree/master/0912-sort-an-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/udayreddy31/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3886-sum-of-sortable-integers](https://github.com/udayreddy31/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Counting
 |  |
 | ------- |
@@ -231,4 +234,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/udayreddy31/Leetcode/tree/master/0078-subsets) |
+## Enumeration
+|  |
+| ------- |
+| [3886-sum-of-sortable-integers](https://github.com/udayreddy31/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 <!---LeetCode Topics End-->
