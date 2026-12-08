@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/udayreddy31/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/udayreddy31/Leetcode/tree/master/0079-word-search) |
 | [0169-majority-element](https://github.com/udayreddy31/Leetcode/tree/master/0169-majority-element) |
 | [0682-baseball-game](https://github.com/udayreddy31/Leetcode/tree/master/0682-baseball-game) |
@@ -224,5 +225,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/udayreddy31/Leetcode/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/udayreddy31/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/udayreddy31/Leetcode/tree/master/0079-word-search) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/udayreddy31/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
