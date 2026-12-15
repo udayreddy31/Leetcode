@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/udayreddy31/Leetcode/tree/master/0079-word-search) |
 | [0169-majority-element](https://github.com/udayreddy31/Leetcode/tree/master/0169-majority-element) |
 | [0682-baseball-game](https://github.com/udayreddy31/Leetcode/tree/master/0682-baseball-game) |
+| [0713-subarray-product-less-than-k](https://github.com/udayreddy31/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0912-sort-an-array](https://github.com/udayreddy31/Leetcode/tree/master/0912-sort-an-array) |
 | [0932-beautiful-array](https://github.com/udayreddy31/Leetcode/tree/master/0932-beautiful-array) |
 | [0994-rotting-oranges](https://github.com/udayreddy31/Leetcode/tree/master/0994-rotting-oranges) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/udayreddy31/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0713-subarray-product-less-than-k](https://github.com/udayreddy31/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0938-range-sum-of-bst](https://github.com/udayreddy31/Leetcode/tree/master/0938-range-sum-of-bst) |
 ## Backtracking
 |  |
@@ -261,4 +263,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/udayreddy31/Leetcode/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/udayreddy31/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+## Sliding Window
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/udayreddy31/Leetcode/tree/master/0713-subarray-product-less-than-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/udayreddy31/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
